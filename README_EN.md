@@ -5,7 +5,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.6.8-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.7.0-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,9 +26,10 @@ PaperPhonePlus Desktop is the macOS desktop client of [Paperphone-plus](https://
 
 The complete release history has moved to [changelog.md](changelog.md).
 
-#### 2.6.8 Release Notes
+#### 2.7.0 Release Notes
 
-- Syncs upstream Lucide icons for identity verification, group message status, calls, QR scanning, the emoji picker, and settings. The Mac sidebar also uses Lucide icons for Moments and Timeline.
+- Timeline adds read-only tabs for administrator-enabled federated sources. On a 2.7.0 server with federated publishing enabled, each post can be shared publicly with attribution or anonymously.
+- Fixes low-contrast Moments and Timeline icons in the Mac Discover sidebar. The icons follow the active theme's foreground color.
 
 
 ---
@@ -89,12 +90,12 @@ Use a server with the upstream friendship fixes and compatible clients. Older cl
 
 ### Download from Releases
 
-Download the 2.6.8 Apple Silicon DMG from [Releases](../../releases).
+Download the 2.7.0 Apple Silicon DMG from [Releases](../../releases).
 
 | File | Description |
 |------|-------------|
-| `PaperPhonePlus-2.6.8-arm64.dmg` | Recommended Apple Silicon DMG installer |
-| `PaperPhonePlus-2.6.8-arm64-mac.zip` | Apple Silicon ZIP archive |
+| `PaperPhonePlus-2.7.0-arm64.dmg` | Recommended Apple Silicon DMG installer |
+| `PaperPhonePlus-2.7.0-arm64-mac.zip` | Apple Silicon ZIP archive |
 | `SHA256SUMS.txt` | SHA-256 checksums for the downloads |
 
 The current installer supports Apple Silicon Macs and is signed with an Apple Developer ID certificate. It does not yet have an Apple notarization ticket stapled to it. The default configuration does not generate Intel or Universal installers. If Gatekeeper blocks the first launch, Control-click the app in Finder, select **Open**, and confirm.

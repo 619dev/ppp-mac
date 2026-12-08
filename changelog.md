@@ -4,6 +4,15 @@ All notable changes and new features are recorded here. Historical entries below
 
 所有重要版本改动和新特性统一记录于此。下方历史条目由仓库原有文档迁移而来。
 
+## 2.7.0
+
+- 时间线新增跨服来源标签页，可浏览管理员启用的来源和公开帖子。连接启用跨服发布的 2.7.0 服务端后，可在发帖时选择公开分享，支持署名或匿名。
+- 修复 Mac「发现」侧栏的朋友圈和时间线图标在浅色背景下难以辨认的问题。图标颜色随当前主题切换。
+- Mac 应用和个人信息页页脚统一为 2.7.0。发布 Apple Silicon DMG、ZIP 和 SHA-256 校验文件。
+
+- Timeline adds read-only tabs for administrator-enabled federated sources. On a 2.7.0 server with federated publishing enabled, each post can be shared publicly with attribution or anonymously.
+- Fixes low-contrast Moments and Timeline icons in the Mac Discover sidebar. The icons follow the active theme's foreground color.
+
 ## 2.6.8
 
 - 同步上游 Lucide 界面图标，覆盖身份验证、群消息状态、通话、扫码、表情选择器和设置，并更新 Mac 侧栏的朋友圈及时间线图标。

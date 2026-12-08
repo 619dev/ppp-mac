@@ -6,7 +6,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.6.8-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.7.0-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,9 +26,10 @@
 
 完整版本更新记录已迁移至 [changelog.md](changelog.md)。
 
-### 2.6.8
+### 2.7.0
 
-- 同步上游 Lucide 界面图标，覆盖身份验证、群消息状态、通话、扫码、表情选择器和设置，并更新 Mac 侧栏的朋友圈及时间线图标。
+- 时间线新增跨服来源标签页，可浏览管理员启用的来源和公开帖子。连接启用跨服发布的 2.7.0 服务端后，可在发帖时选择公开分享，支持署名或匿名。
+- 修复 Mac「发现」侧栏的朋友圈和时间线图标在浅色背景下难以辨认的问题。图标颜色随当前主题切换。
 
 
 Download the Apple Silicon (arm64) DMG from [Releases](../../releases).

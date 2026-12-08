@@ -1,6 +1,6 @@
 # PaperPhonePlus Design System
 
-Version: **2.6.8**. The profile footer displays `PaperPhonePlus v2.6.8`.
+Version: **2.7.0**. The profile footer displays `PaperPhonePlus v2.7.0`.
 
 Contact profiles expose add/remove actions. Group member lists show membership and roles. Mutual password verification belongs to the private contact profile.
 
@@ -14,6 +14,14 @@ Use Lucide for interface controls and status indicators, including the emoji
 picker categories, call playback, QR scanner, language picker, proxy settings,
 and desktop sidebar. Keep actual emoji in the picker and message content.
 Give icon-only controls accessible names and expose selected category state.
+
+The Mac Discover sidebar draws its Moments and Timeline icons with the current
+theme’s primary foreground on the input background. Check both icons at rest
+and on hover in light and dark themes.
+
+Keep the local and federated timelines distinguishable through source tabs.
+Federated detail views are read-only. Show the public sharing option in the
+local composer when the server enables federated publishing.
 
 ## Media and account controls
 
