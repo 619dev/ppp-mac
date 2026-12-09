@@ -5,7 +5,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.7.0-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.7.3-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,10 +26,11 @@ PaperPhonePlus Desktop 是 [Paperphone-plus](https://github.com/619dev/Paperphon
 
 完整版本更新记录已迁移至 [changelog.md](changelog.md)。
 
-#### 2.7.0 更新说明
+#### 2.7.3 更新说明
 
-- 时间线新增跨服来源标签页，可浏览管理员启用的来源和公开帖子。连接启用跨服发布的 2.7.0 服务端后，可在发帖时选择公开分享，支持署名或匿名。
-- 修复 Mac「发现」侧栏的朋友圈和时间线图标在浅色背景下难以辨认的问题。图标颜色随当前主题切换。
+- 在通讯录的「跨服好友」入口申请或管理跨服好友，并发起端到端加密文字私聊。原有群聊支持邀请跨服好友和扫码入群。音视频通话仅限本服。
+- 新发送的群聊图片、视频、语音和文件会在上传前加密，支持单个保存和批量下载。
+- 时间线自动显示管理员启用的跨服来源。跨服功能需要支持相应接口并启用互联的 Paperphone-plus 服务端。
 
 
 ---
@@ -84,7 +85,7 @@ PaperPhonePlus Desktop 是 [Paperphone-plus](https://github.com/619dev/Paperphon
 
 私聊双方升级后，在个人资料页使用约定的额外密码完成双向身份验证；绿色身份标记表示双方挑战及回执已验证。身份密钥改变会撤销信任，需要重新核验。群聊使用服务端公布的成员公钥，无需逐一完成私聊身份验证。成员变更后群密钥按 epoch 轮换，离线客户端恢复时读取历史密钥分发。签名验证结果不作为可信缓存保存。
 
-请配套使用包含上游好友关系修复的服务端及兼容客户端。旧客户端无法解析新签名消息；联系人固定身份后，旧未签名私聊历史也会被拒绝。消息签名不等于附件字节端到端加密，升级无法恢复此前已丢失的群密钥。
+请配套使用包含上游好友关系修复的服务端及兼容客户端。旧客户端无法解析新签名消息；联系人固定身份后，旧未签名私聊历史也会被拒绝。此版本发送的群聊附件在上传前加密。升级无法恢复此前已丢失的群密钥。
 
 ## 📦 安装
 
@@ -94,13 +95,13 @@ PaperPhonePlus Desktop 是 [Paperphone-plus](https://github.com/619dev/Paperphon
 
 | 文件 | 说明 |
 |------|------|
-| `PaperPhonePlus-2.7.0-arm64.dmg` | 推荐：Apple Silicon DMG 安装镜像 |
-| `PaperPhonePlus-2.7.0-arm64-mac.zip` | Apple Silicon ZIP 压缩包 |
+| `PaperPhonePlus-2.7.3-arm64.dmg` | 推荐：Apple Silicon DMG 安装镜像 |
+| `PaperPhonePlus-2.7.3-arm64-mac.zip` | Apple Silicon ZIP 压缩包 |
 | `SHA256SUMS.txt` | 下载文件的 SHA-256 校验值 |
 
 当前安装包适用于 Apple Silicon Mac，并已使用 Apple Developer ID 证书签名；当前构建尚未装订 Apple 公证票据。默认配置不生成 Intel 或 Universal 安装包。如果 Gatekeeper 阻止首次启动，请在 Finder 中按住 Control 点击应用，选择“打开”，再确认启动。
 
-批量下载：进入聊天后点击标题栏中的下载按钮，选择最多 20 个可下载消息，再点击下载确认。下载请求会携带当前登录凭据；同名文件会自动添加序号，下载失败时会显示失败数量。
+批量下载：进入聊天后点击标题栏中的下载按钮，选择最多 20 个可下载消息，再点击下载确认。加密群附件在本地解密。同名文件会自动添加序号，下载失败时会显示失败数量。
 
 ## 🎥 视频会议
 

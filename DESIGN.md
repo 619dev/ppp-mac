@@ -1,6 +1,6 @@
 # PaperPhonePlus Design System
 
-Version: **2.7.0**. The profile footer displays `PaperPhonePlus v2.7.0`.
+Version: **2.7.3**. The profile footer displays `PaperPhonePlus v2.7.3`.
 
 Contact profiles expose add/remove actions. Group member lists show membership and roles. Mutual password verification belongs to the private contact profile.
 
@@ -20,8 +20,14 @@ theme’s primary foreground on the input background. Check both icons at rest
 and on hover in light and dark themes.
 
 Keep the local and federated timelines distinguishable through source tabs.
+Populate remote tabs from the server’s enabled-source list.
 Federated detail views are read-only. Show the public sharing option in the
 local composer when the server enables federated publishing.
+
+Open federated contacts and conversations in the main desktop pane, with
+invitation responses under Contacts and QR scanning under Discover. The
+conversation shows the remote address and safety number. Voice and video
+controls belong to local conversations.
 
 ## Media and account controls
 

@@ -1,4 +1,4 @@
-# Mac 2.7.0 verification
+# Mac 2.7.3 verification
 
 ```sh
 npx tsc --noEmit
@@ -9,18 +9,18 @@ npm run test:media-cache
 npm run build
 ```
 
-The suites use real cryptography with mocked transport and secret storage. They cover signed message tampering, mutual verification, identity replacement, group epochs and membership, offline catch-up, cache-before-cursor ordering, attachment authorization, persistent media cache and eight-language coverage for security, account deletion and password recovery. They do not exercise the native Electron secure-storage bridge or replace two-client acceptance.
+The suites use real cryptography with mocked transport and secret storage. They cover signed message tampering, mutual verification, identity replacement, group epochs and membership, offline catch-up, cache-before-cursor ordering, attachment authorization, persistent media cache and eight-language coverage for security, account deletion, password recovery and federation. They do not exercise the native Electron secure-storage bridge or replace two-client acceptance.
 
 Use a server with the upstream friendship fixes and compatible clients. Verify friendship repair, profile add/remove, reconnect refresh, and group messaging between members who have yet to verify each other privately. Verify both directions of the password handshake, profile focus refresh, changed-key rejection, group leave/kick and offline recovery manually. Trust records use the existing macOS secure-storage bridge. A green identity badge requires the mutual password handshake. Cached signature flags are never trusted. Legacy unsigned private history is refused after pinning. Group signatures are checked against server-published keys.
 
-The signed path uses X25519 and Ed25519. Real ML-KEM registration is not implemented. Signatures do not encrypt uploaded attachment bytes; previously lost group keys cannot be recovered by upgrading.
+The signed path uses X25519 and Ed25519. Real ML-KEM registration is not implemented. The group attachment suite covers encryption before upload, constrained HTTPS downloads, size limits, and tamper rejection. Previously lost group keys cannot be recovered by upgrading.
 
-应用版本、锁文件根包版本及个人信息页底部均为 **2.7.0**。安装包仅支持 arm64。主说明见 [中文文档](../README_CN.md) 和 [English guide](../README_EN.md)。
+应用版本、锁文件根包版本及个人信息页底部均为 **2.7.3**。安装包仅支持 arm64。主说明见 [中文文档](../README_CN.md) 和 [English guide](../README_EN.md)。
 
 
 ## Desktop icon acceptance
 
-- Verify the Profile footer reads `PaperPhonePlus v2.7.0`. Check the verification badge and compare signed, unsigned, and key-pending group message indicators.
+- Verify the Profile footer reads `PaperPhonePlus v2.7.3`. Check the verification badge and compare signed, unsigned, and key-pending group message indicators.
 - Open the emoji picker and check the category controls and their accessible names. Send an emoji, check Recent, and send a sticker.
 - Check the call playback controls, QR scanner, language picker, proxy settings, and the Moments and Timeline entries in the Mac sidebar.
 
@@ -33,8 +33,15 @@ The signed path uses X25519 and Ed25519. Real ML-KEM registration is not impleme
 - Run `npm run verify:mac` to check the signed arm64 app and its notarization, or use `npm run verify:mac -- --allow-unnotarized` to verify architecture and Developer ID signing for a build without a notarization ticket.
 
 
-## 2.7.0 federated timeline acceptance
+## 2.7.3 federated timeline acceptance
 
 - Verify the Moments and Timeline icons in the Discover sidebar against their circular backgrounds in both themes, at rest and on hover. Open both entries.
-- Use two 2.7.0 test servers with public HTTPS. Enable publishing on the source and allow that source on the reader. Check that a local-only post stays local, a public named post shows the author's username and domain, and a public anonymous post hides the author.
-- Add and remove the source tab, switch between feeds, load older remote posts, and open a remote post to check that its details are read-only. Verify the local composer hides the public-sharing option when federated publishing is disabled and that it remains usable with a 2.6.8 server.
+- Use two federation-enabled test servers with public HTTPS. Enable publishing on the source and allow that source on the reader. Check that a local-only post stays local, a public named post shows the author's username and domain, and a public anonymous post hides the author.
+- Confirm enabled sources appear automatically and disabled sources disappear after reopening Timeline. Switch between feeds, load older remote posts, and open a remote post to check that its details are read-only. Verify the local composer hides the public-sharing option when federated publishing is disabled and that it remains usable with a 2.6.8 server.
+
+
+## Federated contacts and groups
+
+- Use two configured HTTPS test servers. Search for a remote address from the Mac Contacts pane, send and accept a request, compare safety numbers, exchange encrypted text, and remove the relationship.
+- Invite a remote contact to an existing group and accept from Contacts → Requests. Try joining via Discover → Scan. Verify the same membership list, text history, and member removal on both servers. Check that voice and video controls remain available for local groups and hidden for remote groups.
+- Send an encrypted group image, video, voice clip, and file. Verify playback, single-file save, and batch download. Check that downloaded bytes match the originals and that a recipient missing a key sees the unavailable state.

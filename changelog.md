@@ -4,6 +4,17 @@ All notable changes and new features are recorded here. Historical entries below
 
 所有重要版本改动和新特性统一记录于此。下方历史条目由仓库原有文档迁移而来。
 
+## 2.7.3
+
+- 在通讯录的「跨服好友」入口申请或管理跨服好友，并发起端到端加密文字私聊。原有群聊支持邀请跨服好友和扫码入群。音视频通话仅限本服。
+- 新发送的群聊图片、视频、语音和文件会在上传前加密，支持单个保存和批量下载。
+- 时间线自动显示管理员启用的跨服来源。跨服功能需要支持相应接口并启用互联的 Paperphone-plus 服务端。
+- 应用与个人信息页页脚版本统一为 2.7.3。发布 Apple Silicon DMG、ZIP 和 SHA-256 校验文件。
+
+- Open Federated Contacts from the Mac sidebar to manage cross-server friendships and start end-to-end encrypted text chats. Existing groups support invitations to federated contacts and QR admission. Voice and video calls remain local to each server.
+- New group images, videos, voice messages, and files are encrypted before upload and support individual and batch downloads.
+- Timeline automatically shows administrator-enabled sources. Federation requires compatible Paperphone-plus servers with federation enabled.
+
 ## 2.7.0
 
 - 时间线新增跨服来源标签页，可浏览管理员启用的来源和公开帖子。连接启用跨服发布的 2.7.0 服务端后，可在发帖时选择公开分享，支持署名或匿名。

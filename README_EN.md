@@ -5,7 +5,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.7.0-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.7.3-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,10 +26,11 @@ PaperPhonePlus Desktop is the macOS desktop client of [Paperphone-plus](https://
 
 The complete release history has moved to [changelog.md](changelog.md).
 
-#### 2.7.0 Release Notes
+#### 2.7.3 Release Notes
 
-- Timeline adds read-only tabs for administrator-enabled federated sources. On a 2.7.0 server with federated publishing enabled, each post can be shared publicly with attribution or anonymously.
-- Fixes low-contrast Moments and Timeline icons in the Mac Discover sidebar. The icons follow the active theme's foreground color.
+- Open Federated Contacts from the Mac sidebar to manage cross-server friendships and start end-to-end encrypted text chats. Existing groups support invitations to federated contacts and QR admission. Voice and video calls remain local to each server.
+- New group images, videos, voice messages, and files are encrypted before upload and support individual and batch downloads.
+- Timeline automatically shows administrator-enabled sources. Federation requires compatible Paperphone-plus servers with federation enabled.
 
 
 ---
@@ -84,23 +85,23 @@ The app does not persist the extra password. While unlocked it exists only in th
 
 After both clients upgrade, use the agreed extra password in the contact profile to complete mutual verification. The green identity badge requires verified challenges and receipts. Changed identity keys revoke trust and require a fresh check. Group chat uses server-published member keys without requiring private verification for each member. Group membership changes rotate the epoch and offline recovery retrieves historical key distributions. Cached signature results are never trusted.
 
-Use a server with the upstream friendship fixes and compatible clients. Older clients cannot parse signed envelopes; unsigned private history is also refused after pinning. Message signatures do not end-to-end encrypt attachment bytes, and upgrades cannot recover previously lost group keys.
+Use a server with the upstream friendship fixes and compatible clients. Older clients cannot parse signed envelopes; unsigned private history is also refused after pinning. Group attachments sent by this version use encrypted uploads. Previously lost group keys cannot be recovered by upgrading.
 
 ## 📦 Installation
 
 ### Download from Releases
 
-Download the 2.7.0 Apple Silicon DMG from [Releases](../../releases).
+Download the 2.7.3 Apple Silicon DMG from [Releases](../../releases).
 
 | File | Description |
 |------|-------------|
-| `PaperPhonePlus-2.7.0-arm64.dmg` | Recommended Apple Silicon DMG installer |
-| `PaperPhonePlus-2.7.0-arm64-mac.zip` | Apple Silicon ZIP archive |
+| `PaperPhonePlus-2.7.3-arm64.dmg` | Recommended Apple Silicon DMG installer |
+| `PaperPhonePlus-2.7.3-arm64-mac.zip` | Apple Silicon ZIP archive |
 | `SHA256SUMS.txt` | SHA-256 checksums for the downloads |
 
 The current installer supports Apple Silicon Macs and is signed with an Apple Developer ID certificate. It does not yet have an Apple notarization ticket stapled to it. The default configuration does not generate Intel or Universal installers. If Gatekeeper blocks the first launch, Control-click the app in Finder, select **Open**, and confirm.
 
-To batch-download attachments, open a chat, select the download button in its header, choose up to 20 downloadable messages, and confirm. Requests include the current authentication token; duplicate filenames receive a numeric suffix, and partial failures report the number of files that could not be downloaded.
+To batch-download attachments, open a chat, select the download button in its header, choose up to 20 downloadable messages, and confirm. The client decrypts encrypted group attachments locally. Duplicate filenames receive a numeric suffix, and partial failures report the number of files that could not be downloaded.
 
 ## 🎥 Video Meetings
 
