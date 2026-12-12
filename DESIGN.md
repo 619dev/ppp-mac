@@ -1,6 +1,6 @@
 # PaperPhonePlus Design System
 
-Version: **2.7.3**. The profile footer displays `PaperPhonePlus v2.7.3`.
+Version: **2.7.6**. The profile footer displays `PaperPhonePlus v2.7.6`.
 
 Contact profiles expose add/remove actions. Group member lists show membership and roles. Mutual password verification belongs to the private contact profile.
 
@@ -27,7 +27,8 @@ local composer when the server enables federated publishing.
 Open federated contacts and conversations in the main desktop pane, with
 invitation responses under Contacts and QR scanning under Discover. The
 conversation shows the remote address and safety number. Voice and video
-controls belong to local conversations.
+controls belong to local conversations. LiveKit Client 2.26.3 powers those
+controls in this release.
 
 ## Media and account controls
 

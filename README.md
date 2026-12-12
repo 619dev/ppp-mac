@@ -6,7 +6,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.7.3-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.7.6-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,11 +26,9 @@
 
 完整版本更新记录已迁移至 [changelog.md](changelog.md)。
 
-### 2.7.3
+### 2.7.6
 
-- 在通讯录的「跨服好友」入口申请或管理跨服好友，并发起端到端加密文字私聊。原有群聊支持邀请跨服好友和扫码入群。音视频通话仅限本服。
-- 新发送的群聊图片、视频、语音和文件会在上传前加密，支持单个保存和批量下载。
-- 时间线自动显示管理员启用的跨服来源。跨服功能需要支持相应接口并启用互联的 Paperphone-plus 服务端。
+- 同步上游 LiveKit Client 2.26.3，更新 Mac 客户端一对一和群组音视频通话使用的 SDK。
 
 
 Download the Apple Silicon (arm64) DMG from [Releases](../../releases).

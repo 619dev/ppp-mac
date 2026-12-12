@@ -5,7 +5,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.7.3-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.7.6-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,11 +26,9 @@ PaperPhonePlus Desktop is the macOS desktop client of [Paperphone-plus](https://
 
 The complete release history has moved to [changelog.md](changelog.md).
 
-#### 2.7.3 Release Notes
+#### 2.7.6 Release Notes
 
-- Open Federated Contacts from the Mac sidebar to manage cross-server friendships and start end-to-end encrypted text chats. Existing groups support invitations to federated contacts and QR admission. Voice and video calls remain local to each server.
-- New group images, videos, voice messages, and files are encrypted before upload and support individual and batch downloads.
-- Timeline automatically shows administrator-enabled sources. Federation requires compatible Paperphone-plus servers with federation enabled.
+- Syncs LiveKit Client 2.26.3 from upstream for one-to-one and group voice and video calls.
 
 
 ---
@@ -91,12 +89,12 @@ Use a server with the upstream friendship fixes and compatible clients. Older cl
 
 ### Download from Releases
 
-Download the 2.7.3 Apple Silicon DMG from [Releases](../../releases).
+Download the 2.7.6 Apple Silicon DMG from [Releases](../../releases).
 
 | File | Description |
 |------|-------------|
-| `PaperPhonePlus-2.7.3-arm64.dmg` | Recommended Apple Silicon DMG installer |
-| `PaperPhonePlus-2.7.3-arm64-mac.zip` | Apple Silicon ZIP archive |
+| `PaperPhonePlus-2.7.6-arm64.dmg` | Recommended Apple Silicon DMG installer |
+| `PaperPhonePlus-2.7.6-arm64-mac.zip` | Apple Silicon ZIP archive |
 | `SHA256SUMS.txt` | SHA-256 checksums for the downloads |
 
 The current installer supports Apple Silicon Macs and is signed with an Apple Developer ID certificate. It does not yet have an Apple notarization ticket stapled to it. The default configuration does not generate Intel or Universal installers. If Gatekeeper blocks the first launch, Control-click the app in Finder, select **Open**, and confirm.
@@ -124,7 +122,7 @@ LiveKit and the Paperphone-plus server must use the same key and secret. Product
 
 #### Prerequisites
 
-- Node.js >= 18
+- Node.js >= 22.22
 - npm >= 9
 - macOS system
 
@@ -200,7 +198,7 @@ The proxy is implemented via Electron's `session.setProxy()` API, transparently 
 | Frontend | React 19 + TypeScript 5.7 |
 | Build Tool | Vite 6 |
 | State Management | Zustand 5 |
-| Video Meetings | LiveKit Client 2.20 (SFU) |
+| Video Meetings | LiveKit Client 2.26.3 (SFU) |
 | Encryption | libsodium-wrappers-sumo + crystals-kyber-js |
 | Packaging | electron-builder |
 | Persistence | electron-store |

@@ -5,7 +5,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.7.3-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.7.6-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,11 +26,9 @@ PaperPhonePlus Desktop 是 [Paperphone-plus](https://github.com/619dev/Paperphon
 
 完整版本更新记录已迁移至 [changelog.md](changelog.md)。
 
-#### 2.7.3 更新说明
+#### 2.7.6 更新说明
 
-- 在通讯录的「跨服好友」入口申请或管理跨服好友，并发起端到端加密文字私聊。原有群聊支持邀请跨服好友和扫码入群。音视频通话仅限本服。
-- 新发送的群聊图片、视频、语音和文件会在上传前加密，支持单个保存和批量下载。
-- 时间线自动显示管理员启用的跨服来源。跨服功能需要支持相应接口并启用互联的 Paperphone-plus 服务端。
+- 同步上游 LiveKit Client 2.26.3，更新 Mac 客户端一对一和群组音视频通话使用的 SDK。
 
 
 ---
@@ -95,8 +93,8 @@ PaperPhonePlus Desktop 是 [Paperphone-plus](https://github.com/619dev/Paperphon
 
 | 文件 | 说明 |
 |------|------|
-| `PaperPhonePlus-2.7.3-arm64.dmg` | 推荐：Apple Silicon DMG 安装镜像 |
-| `PaperPhonePlus-2.7.3-arm64-mac.zip` | Apple Silicon ZIP 压缩包 |
+| `PaperPhonePlus-2.7.6-arm64.dmg` | 推荐：Apple Silicon DMG 安装镜像 |
+| `PaperPhonePlus-2.7.6-arm64-mac.zip` | Apple Silicon ZIP 压缩包 |
 | `SHA256SUMS.txt` | 下载文件的 SHA-256 校验值 |
 
 当前安装包适用于 Apple Silicon Mac，并已使用 Apple Developer ID 证书签名；当前构建尚未装订 Apple 公证票据。默认配置不生成 Intel 或 Universal 安装包。如果 Gatekeeper 阻止首次启动，请在 Finder 中按住 Control 点击应用，选择“打开”，再确认启动。
@@ -124,7 +122,7 @@ LiveKit 与 Paperphone-plus 服务端必须使用相同的 key 和 secret。生�
 
 #### 环境要求
 
-- Node.js >= 18
+- Node.js >= 22.22
 - npm >= 9
 - macOS 系统
 
@@ -200,7 +198,7 @@ npm run build:mac
 | 前端框架 | React 19 + TypeScript 5.7 |
 | 构建工具 | Vite 6 |
 | 状态管理 | Zustand 5 |
-| 视频会议 | LiveKit Client 2.20（SFU） |
+| 视频会议 | LiveKit Client 2.26.3（SFU） |
 | 加密 | libsodium-wrappers-sumo + crystals-kyber-js |
 | 打包 | electron-builder |
 | 持久化 | electron-store |

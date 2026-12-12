@@ -4,6 +4,13 @@ All notable changes and new features are recorded here. Historical entries below
 
 所有重要版本改动和新特性统一记录于此。下方历史条目由仓库原有文档迁移而来。
 
+## 2.7.6
+
+- 同步上游 LiveKit Client 2.26.3，更新 Mac 客户端一对一和群组音视频通话使用的 SDK。
+- 应用及个人信息页统一为 2.7.6。Apple Silicon 安装包提供 DMG、ZIP 和 SHA-256 校验文件。
+
+- Syncs LiveKit Client 2.26.3 from upstream for one-to-one and group voice and video calls.
+
 ## 2.7.3
 
 - 在通讯录的「跨服好友」入口申请或管理跨服好友，并发起端到端加密文字私聊。原有群聊支持邀请跨服好友和扫码入群。音视频通话仅限本服。
