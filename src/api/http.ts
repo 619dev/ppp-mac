@@ -252,13 +252,15 @@ export async function downloadFileFromServer(url: string): Promise<Blob> {
   return cachedMediaBlob(serverAttachmentUrl(url))
 }
 
-export async function fetchServerAttachmentBlob(url: URL): Promise<Blob> {
+export async function fetchServerAttachmentBlob(url: URL, signal?: AbortSignal): Promise<Blob> {
   const target = serverAttachmentUrl(url.href)
   const request = (token: string | null) => fetch(target, {
+    ...(signal ? { signal } : {}),
     headers: token ? { Authorization: `Bearer ${token}` } : {},
   })
   let res = await request(localStorage.getItem('token'))
   if (res.status === 401) {
+    signal?.throwIfAborted()
     const refreshed = await refreshAccessToken()
     if (refreshed) res = await request(refreshed)
   }

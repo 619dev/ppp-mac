@@ -4,6 +4,17 @@ All notable changes and new features are recorded here. Historical entries below
 
 所有重要版本改动和新特性统一记录于此。下方历史条目由仓库原有文档迁移而来。
 
+## 2.7.7
+
+- 关闭时间线贴文详情后回到原阅读位置。列表和详情五分钟内复用缓存，列表支持手动刷新。
+- 时间线列表按需加载封面，离开后取消已无人使用的下载。重连后复用本地媒体，Cache Storage 不可用时使用 IndexedDB。
+- 文本外观在「消息隐私」中手动解锁，保留自动锁定。个人信息页底部读取应用包版本。
+- 清理构建缓存后生成 Apple Silicon DMG、ZIP 和 SHA-256 校验文件。
+
+- Returning from a Timeline post restores the reading position. Feed and detail snapshots are reused for five minutes, and the feed has a manual refresh control.
+- The Timeline feed loads covers as needed and cancels downloads when the last viewer leaves. Cached media is reused after reconnecting, with IndexedDB available when Cache Storage is unavailable.
+- Unlock text appearance manually in Message Privacy. Automatic locking remains available. The Profile footer reads the version from the app package.
+
 ## 2.7.6
 
 - 同步上游 LiveKit Client 2.26.3，更新 Mac 客户端一对一和群组音视频通话使用的 SDK。

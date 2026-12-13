@@ -29,7 +29,8 @@ export function writeOfflineData<T>(key: string, value: T): void {
   } catch (error) {
     console.warn('[OfflineCache] Could not persist data:', key, error)
   }
-  void cacheMediaIn(value)
+  // Timeline media is fetched on display. A feed may contain many full-length videos.
+  if (key !== 'timeline' && !key.startsWith('timeline:')) void cacheMediaIn(value)
 }
 
 function collectMediaUrls(value: unknown, urls: Set<string>, depth = 0): void {
@@ -50,7 +51,6 @@ function collectMediaUrls(value: unknown, urls: Set<string>, depth = 0): void {
 }
 
 export async function cacheMediaIn(value: unknown): Promise<void> {
-  if (!('caches' in window)) return
   const urls = new Set<string>()
   collectMediaUrls(value, urls)
   if (urls.size === 0) return
@@ -65,7 +65,7 @@ export async function clearOfflineCache(): Promise<void> {
     .forEach(key => localStorage.removeItem(key))
 
   await clearMediaCache()
-  if ('caches' in window) {
+  if (globalThis.caches) {
     const names = await caches.keys()
     await Promise.all(names.filter(name => name === 'paperphone-media-v2' || name === STICKER_CACHE_NAME).map(name => caches.delete(name)))
   }

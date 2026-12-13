@@ -1,6 +1,6 @@
 # PaperPhonePlus Design System
 
-Version: **2.7.6**. The profile footer displays `PaperPhonePlus v2.7.6`.
+Version: **2.7.7**. The profile footer displays `PaperPhonePlus v2.7.7`.
 
 Contact profiles expose add/remove actions. Group member lists show membership and roles. Mutual password verification belongs to the private contact profile.
 
@@ -30,10 +30,15 @@ conversation shows the remote address and safety number. Voice and video
 controls belong to local conversations. LiveKit Client 2.26.3 powers those
 controls in this release.
 
+Unlock text appearance from Message Privacy. Start the desktop without an
+unlock dialog and keep the lock state visible in settings.
+
 ## Media and account controls
 
 Keep the Timeline list mounted while showing the composer or post detail so the
-return action restores the scroll position. During uploads, show the current
+return action restores the scroll position. Reserve space for feed covers and
+load them near the viewport. Defer video playback and full video downloads to
+the detail view. During uploads, show the current
 filename and percent complete, and disable file selection and publishing.
 
 Place the inactivity period and immediate deletion in a dedicated Profile

@@ -6,7 +6,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.7.6-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.7.7-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,9 +26,11 @@
 
 完整版本更新记录已迁移至 [changelog.md](changelog.md)。
 
-### 2.7.6
+### 2.7.7
 
-- 同步上游 LiveKit Client 2.26.3，更新 Mac 客户端一对一和群组音视频通话使用的 SDK。
+- 关闭时间线贴文详情后回到原阅读位置。列表和详情五分钟内复用缓存，列表支持手动刷新。
+- 时间线列表按需加载封面，离开后取消已无人使用的下载。重连后复用本地媒体，Cache Storage 不可用时使用 IndexedDB。
+- 文本外观在「消息隐私」中手动解锁，保留自动锁定。个人信息页底部读取应用包版本。
 
 
 Download the Apple Silicon (arm64) DMG from [Releases](../../releases).
