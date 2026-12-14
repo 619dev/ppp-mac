@@ -1,6 +1,6 @@
 # PaperPhonePlus Design System
 
-Version: **2.7.7**. The profile footer displays `PaperPhonePlus v2.7.7`.
+Version: **2.8.0**. The profile footer displays `PaperPhonePlus v2.8.0`.
 
 Contact profiles expose add/remove actions. Group member lists show membership and roles. Mutual password verification belongs to the private contact profile.
 
@@ -22,7 +22,8 @@ and on hover in light and dark themes.
 Keep the local and federated timelines distinguishable through source tabs.
 Populate remote tabs from the server’s enabled-source list.
 Federated detail views are read-only. Show the public sharing option in the
-local composer when the server enables federated publishing.
+local composer when the server enables federated publishing. Select it by
+default and keep the local-only choice available.
 
 Open federated contacts and conversations in the main desktop pane, with
 invitation responses under Contacts and QR scanning under Discover. The
@@ -31,15 +32,18 @@ controls belong to local conversations. LiveKit Client 2.26.3 powers those
 controls in this release.
 
 Unlock text appearance from Message Privacy. Start the desktop without an
-unlock dialog and keep the lock state visible in settings.
+unlock dialog. Highlight the Message Privacy entry on Profile while text
+appearance is locked, with controls to dismiss or opt out of the reminder.
 
 ## Media and account controls
 
 Keep the Timeline list mounted while showing the composer or post detail so the
 return action restores the scroll position. Reserve space for feed covers and
 load them near the viewport. Defer video playback and full video downloads to
-the detail view. During uploads, show the current
-filename and percent complete, and disable file selection and publishing.
+the detail view. Use a non-black frame for new video covers. Show a video
+placeholder when frame sampling cannot find a usable cover. During uploads,
+show the current filename and percent complete, and disable file selection and
+publishing.
 
 Place the inactivity period and immediate deletion in a dedicated Profile
 view. Display the saved period, confirm immediate deletion with the account

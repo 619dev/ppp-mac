@@ -1,4 +1,4 @@
-# Mac 2.7.7 verification
+# Mac 2.8.0 verification
 
 ```sh
 npx tsc --noEmit
@@ -16,12 +16,12 @@ Use a server with the upstream friendship fixes and compatible clients. Verify f
 
 The signed path uses X25519 and Ed25519. Real ML-KEM registration is not implemented. The group attachment suite covers encryption before upload, constrained HTTPS downloads, size limits, and tamper rejection. Previously lost group keys cannot be recovered by upgrading.
 
-应用版本、锁文件根包版本及个人信息页底部均为 **2.7.7**。安装包仅支持 arm64。主说明见 [中文文档](../README_CN.md) 和 [English guide](../README_EN.md)。
+应用版本、锁文件根包版本及个人信息页底部均为 **2.8.0**。安装包仅支持 arm64。主说明见 [中文文档](../README_CN.md) 和 [English guide](../README_EN.md)。
 
 
 ## Desktop icon acceptance
 
-- Verify the Profile footer reads `PaperPhonePlus v2.7.7`. Check the verification badge and compare signed, unsigned, and key-pending group message indicators.
+- Verify the Profile footer reads `PaperPhonePlus v2.8.0`. Check the verification badge and compare signed, unsigned, and key-pending group message indicators.
 - Open the emoji picker and check the category controls and their accessible names. Send an emoji, check Recent, and send a sticker.
 - Check the call playback controls, QR scanner, language picker, proxy settings, and the Moments and Timeline entries in the Mac sidebar.
 
@@ -56,15 +56,22 @@ Join a group meeting and verify camera, microphone, device switching,
 mute/unmute, disconnect, and reconnect.
 
 
-## 2.7.7 Timeline and text appearance
+## Timeline and text appearance
 
 The Timeline suite uses headless Chrome with mocked API responses. Set
 `CHROME_BIN` to the Chrome executable if Chrome is installed outside
 `/Applications`. The suite checks the desktop back button, snapshot reuse,
-video deferral, IndexedDB fallback, and cache clearing.
+video deferral, IndexedDB fallback, cache clearing, and default federation
+visibility for enabled and disabled servers.
 
 In the installed app, open a post from a scrolled feed and return to the same
 position. Refresh the feed manually and check that reopening a recent post
 reuses its snapshot. Enable text appearance and restart the app. Check that it
 starts with text appearance locked, then open Message Privacy and unlock it
 manually. Verify automatic locking with the selected timeout.
+
+
+## 2.8.0 video cover and reminder acceptance
+
+- In both composers, select a video that opens on a black frame before showing visible content. Confirm a visible frame is uploaded as the cover. Select an entirely black video and verify it can still be published with the no-cover message. In Timeline, also check the placeholder.
+- On Profile, lock text appearance and verify the Message Privacy reminder. Dismiss it and reopen Profile. Verify the reminder returns unless the opt-out was selected. Confirm the Profile footer displays `PaperPhonePlus v2.8.0`.

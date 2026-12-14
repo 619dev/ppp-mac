@@ -5,7 +5,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.7.7-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.8.0-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,11 +26,11 @@ PaperPhonePlus Desktop is the macOS desktop client of [Paperphone-plus](https://
 
 The complete release history has moved to [changelog.md](changelog.md).
 
-#### 2.7.7 Release Notes
+#### 2.8.0 Release Notes
 
-- Returning from a Timeline post restores the reading position. Feed and detail snapshots are reused for five minutes, and the feed has a manual refresh control.
-- The Timeline feed loads covers as needed and cancels downloads when the last viewer leaves. Cached media is reused after reconnecting, with IndexedDB available when Cache Storage is unavailable.
-- Unlock text appearance manually in Message Privacy. Automatic locking remains available. The Profile footer reads the version from the app package.
+- Timeline and Moments skip black frames when generating video covers. If no usable frame is found, the video can still be published and the Timeline feed displays a placeholder.
+- When the server enables federated publishing, new Timeline posts default to public federation. Uncheck the option to publish locally.
+- Profile highlights Message Privacy when text appearance is locked. The reminder can be dismissed for the current visit or disabled for future visits.
 
 
 ---
@@ -91,12 +91,12 @@ Use a server with the upstream friendship fixes and compatible clients. Older cl
 
 ### Download from Releases
 
-Download the 2.7.7 Apple Silicon DMG from [Releases](../../releases).
+Download the 2.8.0 Apple Silicon DMG from [Releases](../../releases).
 
 | File | Description |
 |------|-------------|
-| `PaperPhonePlus-2.7.7-arm64.dmg` | Recommended Apple Silicon DMG installer |
-| `PaperPhonePlus-2.7.7-arm64-mac.zip` | Apple Silicon ZIP archive |
+| `PaperPhonePlus-2.8.0-arm64.dmg` | Recommended Apple Silicon DMG installer |
+| `PaperPhonePlus-2.8.0-arm64-mac.zip` | Apple Silicon ZIP archive |
 | `SHA256SUMS.txt` | SHA-256 checksums for the downloads |
 
 The current installer supports Apple Silicon Macs and is signed with an Apple Developer ID certificate. It does not yet have an Apple notarization ticket stapled to it. The default configuration does not generate Intel or Universal installers. If Gatekeeper blocks the first launch, Control-click the app in Finder, select **Open**, and confirm.

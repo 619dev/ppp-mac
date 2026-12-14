@@ -6,7 +6,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.7.7-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.8.0-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,11 +26,11 @@
 
 完整版本更新记录已迁移至 [changelog.md](changelog.md)。
 
-### 2.7.7
+### 2.8.0
 
-- 关闭时间线贴文详情后回到原阅读位置。列表和详情五分钟内复用缓存，列表支持手动刷新。
-- 时间线列表按需加载封面，离开后取消已无人使用的下载。重连后复用本地媒体，Cache Storage 不可用时使用 IndexedDB。
-- 文本外观在「消息隐私」中手动解锁，保留自动锁定。个人信息页底部读取应用包版本。
+- 时间线和朋友圈上传视频时会跳过黑帧，寻找可用画面作为封面。找不到时仍可发布视频，时间线列表显示占位图。
+- 服务端启用跨服发布时，新建时间线帖子默认勾选跨服公开。取消勾选即可仅发布到本服。
+- 文本外观锁定时，个人信息页会标出「消息隐私」，支持关闭本次提示或勾选「下次不再提示」。
 
 
 Download the Apple Silicon (arm64) DMG from [Releases](../../releases).
