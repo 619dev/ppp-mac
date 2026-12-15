@@ -1,4 +1,4 @@
-# Mac 2.8.0 verification
+# Mac 2.8.3 verification
 
 ```sh
 npx tsc --noEmit
@@ -7,6 +7,7 @@ npm run test:attachments
 npm run test:i18n
 npm run test:media-cache
 npm run test:timeline
+npm run test:federated-chat
 npm run build
 ```
 
@@ -16,12 +17,12 @@ Use a server with the upstream friendship fixes and compatible clients. Verify f
 
 The signed path uses X25519 and Ed25519. Real ML-KEM registration is not implemented. The group attachment suite covers encryption before upload, constrained HTTPS downloads, size limits, and tamper rejection. Previously lost group keys cannot be recovered by upgrading.
 
-应用版本、锁文件根包版本及个人信息页底部均为 **2.8.0**。安装包仅支持 arm64。主说明见 [中文文档](../README_CN.md) 和 [English guide](../README_EN.md)。
+应用版本、锁文件根包版本及个人信息页底部均为 **2.8.3**。安装包仅支持 arm64。主说明见 [中文文档](../README_CN.md) 和 [English guide](../README_EN.md)。
 
 
 ## Desktop icon acceptance
 
-- Verify the Profile footer reads `PaperPhonePlus v2.8.0`. Check the verification badge and compare signed, unsigned, and key-pending group message indicators.
+- Verify the Profile footer reads `PaperPhonePlus v2.8.3`. Check the verification badge and compare signed, unsigned, and key-pending group message indicators.
 - Open the emoji picker and check the category controls and their accessible names. Send an emoji, check Recent, and send a sticker.
 - Check the call playback controls, QR scanner, language picker, proxy settings, and the Moments and Timeline entries in the Mac sidebar.
 
@@ -71,7 +72,16 @@ starts with text appearance locked, then open Message Privacy and unlock it
 manually. Verify automatic locking with the selected timeout.
 
 
-## 2.8.0 video cover and reminder acceptance
+## Video cover and reminder acceptance
 
 - In both composers, select a video that opens on a black frame before showing visible content. Confirm a visible frame is uploaded as the cover. Select an entirely black video and verify it can still be published with the no-cover message. In Timeline, also check the placeholder.
-- On Profile, lock text appearance and verify the Message Privacy reminder. Dismiss it and reopen Profile. Verify the reminder returns unless the opt-out was selected. Confirm the Profile footer displays `PaperPhonePlus v2.8.0`.
+- On Profile, lock text appearance and verify the Message Privacy reminder. Dismiss it and reopen Profile. Verify the reminder returns unless the opt-out was selected. Confirm the Profile footer displays `PaperPhonePlus v2.8.3`.
+
+
+## 2.8.3 federated chat acceptance
+
+Use two compatible servers with federation enabled. Open an accepted contact
+from Contacts and from the chat title. Verify the return action, presence,
+signed identity verification, and matching safety numbers. Set a remark and
+confirm the other server does not receive it. Verify encrypted media, stickers,
+replies, batch download, read receipts, typing, and synchronized expiry.

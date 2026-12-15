@@ -5,7 +5,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.8.0-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.8.3-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,11 +26,11 @@ PaperPhonePlus Desktop 是 [Paperphone-plus](https://github.com/619dev/Paperphon
 
 完整版本更新记录已迁移至 [changelog.md](changelog.md)。
 
-#### 2.8.0 更新说明
+#### 2.8.3 更新说明
 
-- 时间线和朋友圈上传视频时会跳过黑帧，寻找可用画面作为封面。找不到时仍可发布视频，时间线列表显示占位图。
-- 服务端启用跨服发布时，新建时间线帖子默认勾选跨服公开。取消勾选即可仅发布到本服。
-- 文本外观锁定时，个人信息页会标出「消息隐私」，支持关闭本次提示或勾选「下次不再提示」。
+- 从联系人或聊天标题打开跨服好友资料，查看在线状态和安全号码，设置仅保存在本服的备注，并发起签名身份核验。
+- 跨服私聊复用桌面聊天界面，支持加密媒体和文件、语音、贴纸、引用、批量下载、已读回执、输入提示和同步自动删除。
+- 跨服新功能需要双方服务端和客户端同步升级。
 
 
 ---
@@ -95,8 +95,8 @@ PaperPhonePlus Desktop 是 [Paperphone-plus](https://github.com/619dev/Paperphon
 
 | 文件 | 说明 |
 |------|------|
-| `PaperPhonePlus-2.8.0-arm64.dmg` | 推荐：Apple Silicon DMG 安装镜像 |
-| `PaperPhonePlus-2.8.0-arm64-mac.zip` | Apple Silicon ZIP 压缩包 |
+| `PaperPhonePlus-2.8.3-arm64.dmg` | 推荐：Apple Silicon DMG 安装镜像 |
+| `PaperPhonePlus-2.8.3-arm64-mac.zip` | Apple Silicon ZIP 压缩包 |
 | `SHA256SUMS.txt` | 下载文件的 SHA-256 校验值 |
 
 当前安装包适用于 Apple Silicon Mac，并已使用 Apple Developer ID 证书签名；当前构建尚未装订 Apple 公证票据。默认配置不生成 Intel 或 Universal 安装包。如果 Gatekeeper 阻止首次启动，请在 Finder 中按住 Control 点击应用，选择“打开”，再确认启动。
@@ -151,6 +151,7 @@ npm run test:attachments
 npm run test:i18n
 npm run test:media-cache
 npm run test:timeline
+npm run test:federated-chat
 
 # 打包 macOS 安装包
 npm run build:mac

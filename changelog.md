@@ -4,6 +4,17 @@ All notable changes and new features are recorded here. Historical entries below
 
 所有重要版本改动和新特性统一记录于此。下方历史条目由仓库原有文档迁移而来。
 
+## 2.8.3
+
+- 从联系人或聊天标题打开跨服好友资料，查看在线状态和安全号码，设置仅保存在本服的备注，并发起签名身份核验。
+- 跨服私聊复用桌面聊天界面，支持加密媒体和文件、语音、贴纸、引用、批量下载、已读回执、输入提示和同步自动删除。
+- 跨服新功能需要双方服务端和客户端同步升级。
+- 个人信息页底部显示 2.8.3。提供 Apple Silicon DMG、ZIP 和 SHA-256 校验文件。
+
+- Open a federated contact profile from Contacts or the chat title to view presence and safety numbers, set a remark private to the home server, and start signed identity verification.
+- Federated chats use the desktop conversation view with encrypted media and files, voice notes, stickers, replies, batch downloads, read receipts, typing indicators, and synchronized expiry.
+- Upgrade both servers and clients to use the new federation features.
+
 ## 2.8.0
 
 - 时间线和朋友圈上传视频时会跳过黑帧，寻找可用画面作为封面。找不到时仍可发布视频，时间线列表显示占位图。

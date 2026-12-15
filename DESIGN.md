@@ -1,6 +1,6 @@
 # PaperPhonePlus Design System
 
-Version: **2.8.0**. The profile footer displays `PaperPhonePlus v2.8.0`.
+Version: **2.8.3**. The profile footer displays `PaperPhonePlus v2.8.3`.
 
 Contact profiles expose add/remove actions. Group member lists show membership and roles. Mutual password verification belongs to the private contact profile.
 
@@ -27,7 +27,9 @@ default and keep the local-only choice available.
 
 Open federated contacts and conversations in the main desktop pane, with
 invitation responses under Contacts and QR scanning under Discover. The
-conversation shows the remote address and safety number. Voice and video
+conversation shares the standard chat layout. Open the remote profile from
+Contacts or the chat title to show the address, presence, and safety number.
+A private remark changes the local display name. Voice and video
 controls belong to local conversations. LiveKit Client 2.26.3 powers those
 controls in this release.
 
