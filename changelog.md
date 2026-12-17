@@ -4,6 +4,15 @@ All notable changes and new features are recorded here. Historical entries below
 
 所有重要版本改动和新特性统一记录于此。下方历史条目由仓库原有文档迁移而来。
 
+## 2.8.4
+
+- 本服一对一语音、视频和群会议强制使用 LiveKit 端到端媒体加密。通话界面显示加密建立、成功和失败状态。
+- 通话需要 2.8.4 或兼容的 Paperphone-plus 服务端和客户端。加密建立失败时会结束通话。
+- 个人信息页显示应用版本 2.8.4。发布 Apple Silicon DMG、ZIP 和 SHA-256 校验文件。
+
+- Local one-to-one calls and group meetings require LiveKit end-to-end media encryption. The call interface shows encryption setup, success, and failure states.
+- Calls require Paperphone-plus server and clients compatible with 2.8.4. Calls end if the encryption setup fails.
+
 ## 2.8.3
 
 - 从联系人或聊天标题打开跨服好友资料，查看在线状态和安全号码，设置仅保存在本服的备注，并发起签名身份核验。

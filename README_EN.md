@@ -5,7 +5,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.8.3-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.8.4-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,11 +26,10 @@ PaperPhonePlus Desktop is the macOS desktop client of [Paperphone-plus](https://
 
 The complete release history has moved to [changelog.md](changelog.md).
 
-#### 2.8.3 Release Notes
+#### 2.8.4 Release Notes
 
-- Open a federated contact profile from Contacts or the chat title to view presence and safety numbers, set a remark private to the home server, and start signed identity verification.
-- Federated chats use the desktop conversation view with encrypted media and files, voice notes, stickers, replies, batch downloads, read receipts, typing indicators, and synchronized expiry.
-- Upgrade both servers and clients to use the new federation features.
+- Local one-to-one calls and group meetings require LiveKit end-to-end media encryption. The call interface shows encryption setup, success, and failure states.
+- Calls require Paperphone-plus server and clients compatible with 2.8.4. Calls end if the encryption setup fails.
 
 
 ---
@@ -91,12 +90,12 @@ Use a server with the upstream friendship fixes and compatible clients. Older cl
 
 ### Download from Releases
 
-Download the 2.8.3 Apple Silicon DMG from [Releases](../../releases).
+Download the 2.8.4 Apple Silicon DMG from [Releases](../../releases).
 
 | File | Description |
 |------|-------------|
-| `PaperPhonePlus-2.8.3-arm64.dmg` | Recommended Apple Silicon DMG installer |
-| `PaperPhonePlus-2.8.3-arm64-mac.zip` | Apple Silicon ZIP archive |
+| `PaperPhonePlus-2.8.4-arm64.dmg` | Recommended Apple Silicon DMG installer |
+| `PaperPhonePlus-2.8.4-arm64-mac.zip` | Apple Silicon ZIP archive |
 | `SHA256SUMS.txt` | SHA-256 checksums for the downloads |
 
 The current installer supports Apple Silicon Macs and is signed with an Apple Developer ID certificate. It does not yet have an Apple notarization ticket stapled to it. The default configuration does not generate Intel or Universal installers. If Gatekeeper blocks the first launch, Control-click the app in Finder, select **Open**, and confirm.
@@ -110,7 +109,7 @@ To batch-download attachments, open a chat, select the download button in its he
 3. The group owner is the meeting host and can mute everyone or switch between lecture and discussion modes.
 4. In lecture mode, regular participants remain muted; they can unmute after the host returns the room to discussion mode.
 
-Group meetings and one-on-one calls use a LiveKit SFU. The Mac client requires an updated Paperphone-plus server exposing `/api/calls/meeting-token` and `/api/calls/direct-token`. Configure these production environment variables on the server:
+Group meetings and one-on-one calls use LiveKit with mandatory end-to-end media encryption. Use Paperphone-plus server 2.8.4 or a compatible release exposing `/api/calls/meeting-token` and `/api/calls/direct-token`. Configure these production environment variables on the server:
 
 ```text
 LIVEKIT_URL=wss://meeting.example.com

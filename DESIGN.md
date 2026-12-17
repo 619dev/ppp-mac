@@ -1,6 +1,6 @@
 # PaperPhonePlus Design System
 
-Version: **2.8.3**. The profile footer displays `PaperPhonePlus v2.8.3`.
+Version: **2.8.4**. The profile footer displays `PaperPhonePlus v2.8.4`.
 
 Contact profiles expose add/remove actions. Group member lists show membership and roles. Mutual password verification belongs to the private contact profile.
 
@@ -31,7 +31,9 @@ conversation shares the standard chat layout. Open the remote profile from
 Contacts or the chat title to show the address, presence, and safety number.
 A private remark changes the local display name. Voice and video
 controls belong to local conversations. LiveKit Client 2.26.3 powers those
-controls in this release.
+controls in this release. Show the encrypted state after successful setup.
+Gate media subscription on verified key delivery and stop the call on
+encryption failure.
 
 Unlock text appearance from Message Privacy. Start the desktop without an
 unlock dialog. Highlight the Message Privacy entry on Profile while text

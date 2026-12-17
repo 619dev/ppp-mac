@@ -6,7 +6,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.8.3-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.8.4-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,11 +26,10 @@
 
 完整版本更新记录已迁移至 [changelog.md](changelog.md)。
 
-### 2.8.3
+### 2.8.4
 
-- 从联系人或聊天标题打开跨服好友资料，查看在线状态和安全号码，设置仅保存在本服的备注，并发起签名身份核验。
-- 跨服私聊复用桌面聊天界面，支持加密媒体和文件、语音、贴纸、引用、批量下载、已读回执、输入提示和同步自动删除。
-- 跨服新功能需要双方服务端和客户端同步升级。
+- 本服一对一语音、视频和群会议强制使用 LiveKit 端到端媒体加密。通话界面显示加密建立、成功和失败状态。
+- 通话需要 2.8.4 或兼容的 Paperphone-plus 服务端和客户端。加密建立失败时会结束通话。
 
 
 Download the Apple Silicon (arm64) DMG from [Releases](../../releases).
