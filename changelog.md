@@ -4,6 +4,15 @@ All notable changes and new features are recorded here. Historical entries below
 
 所有重要版本改动和新特性统一记录于此。下方历史条目由仓库原有文档迁移而来。
 
+## 2.8.5
+
+- 支持 2.8.5 服务端发起的单账号身份密钥重置。用户再次登录时，本机会准备新密钥，并在密码及已启用的双重验证通过后完成登记。
+- 重置后请与联系人重新核验身份。依赖旧密钥的历史消息可能无法解密。
+- 个人信息页显示 2.8.5。发布 Apple Silicon DMG、ZIP 和 SHA-256 校验文件。
+
+- Supports account-scoped identity resets initiated by a 2.8.5 server. The Mac prepares fresh keys at the next login and installs them after password verification and any required second factor succeed.
+- Verify contact identities again after a reset. History that depends on the old keys may be unreadable.
+
 ## 2.8.4
 
 - 本服一对一语音、视频和群会议强制使用 LiveKit 端到端媒体加密。通话界面显示加密建立、成功和失败状态。

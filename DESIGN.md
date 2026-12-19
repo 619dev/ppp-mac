@@ -1,6 +1,6 @@
 # PaperPhonePlus Design System
 
-Version: **2.8.4**. The profile footer displays `PaperPhonePlus v2.8.4`.
+Version: **2.8.5**. The profile footer displays `PaperPhonePlus v2.8.5`.
 
 Contact profiles expose add/remove actions. Group member lists show membership and roles. Mutual password verification belongs to the private contact profile.
 
@@ -38,6 +38,11 @@ encryption failure.
 Unlock text appearance from Message Privacy. Start the desktop without an
 unlock dialog. Highlight the Message Privacy entry on Profile while text
 appearance is locked, with controls to dismiss or opt out of the reminder.
+
+During an identity reset, stage the new private keys in macOS secure storage.
+Keep the live identity in place until the login completes. Clear cached sender
+keys before opening the authenticated desktop. Show a localized message if
+the account already enrolled a different device's keys.
 
 ## Media and account controls
 

@@ -5,7 +5,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.8.4-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.8.5-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,10 +26,10 @@ PaperPhonePlus Desktop is the macOS desktop client of [Paperphone-plus](https://
 
 The complete release history has moved to [changelog.md](changelog.md).
 
-#### 2.8.4 Release Notes
+#### 2.8.5 Release Notes
 
-- Local one-to-one calls and group meetings require LiveKit end-to-end media encryption. The call interface shows encryption setup, success, and failure states.
-- Calls require Paperphone-plus server and clients compatible with 2.8.4. Calls end if the encryption setup fails.
+- Supports account-scoped identity resets initiated by a 2.8.5 server. The Mac prepares fresh keys at the next login and installs them after password verification and any required second factor succeed.
+- Verify contact identities again after a reset. History that depends on the old keys may be unreadable.
 
 
 ---
@@ -90,12 +90,12 @@ Use a server with the upstream friendship fixes and compatible clients. Older cl
 
 ### Download from Releases
 
-Download the 2.8.4 Apple Silicon DMG from [Releases](../../releases).
+Download the 2.8.5 Apple Silicon DMG from [Releases](../../releases).
 
 | File | Description |
 |------|-------------|
-| `PaperPhonePlus-2.8.4-arm64.dmg` | Recommended Apple Silicon DMG installer |
-| `PaperPhonePlus-2.8.4-arm64-mac.zip` | Apple Silicon ZIP archive |
+| `PaperPhonePlus-2.8.5-arm64.dmg` | Recommended Apple Silicon DMG installer |
+| `PaperPhonePlus-2.8.5-arm64-mac.zip` | Apple Silicon ZIP archive |
 | `SHA256SUMS.txt` | SHA-256 checksums for the downloads |
 
 The current installer supports Apple Silicon Macs and is signed with an Apple Developer ID certificate. It does not yet have an Apple notarization ticket stapled to it. The default configuration does not generate Intel or Universal installers. If Gatekeeper blocks the first launch, Control-click the app in Finder, select **Open**, and confirm.

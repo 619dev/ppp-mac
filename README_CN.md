@@ -5,7 +5,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.8.4-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.8.5-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,10 +26,10 @@ PaperPhonePlus Desktop 是 [Paperphone-plus](https://github.com/619dev/Paperphon
 
 完整版本更新记录已迁移至 [changelog.md](changelog.md)。
 
-#### 2.8.4 更新说明
+#### 2.8.5 更新说明
 
-- 本服一对一语音、视频和群会议强制使用 LiveKit 端到端媒体加密。通话界面显示加密建立、成功和失败状态。
-- 通话需要 2.8.4 或兼容的 Paperphone-plus 服务端和客户端。加密建立失败时会结束通话。
+- 支持 2.8.5 服务端发起的单账号身份密钥重置。用户再次登录时，本机会准备新密钥，并在密码及已启用的双重验证通过后完成登记。
+- 重置后请与联系人重新核验身份。依赖旧密钥的历史消息可能无法解密。
 
 
 ---
@@ -94,8 +94,8 @@ PaperPhonePlus Desktop 是 [Paperphone-plus](https://github.com/619dev/Paperphon
 
 | 文件 | 说明 |
 |------|------|
-| `PaperPhonePlus-2.8.4-arm64.dmg` | 推荐：Apple Silicon DMG 安装镜像 |
-| `PaperPhonePlus-2.8.4-arm64-mac.zip` | Apple Silicon ZIP 压缩包 |
+| `PaperPhonePlus-2.8.5-arm64.dmg` | 推荐：Apple Silicon DMG 安装镜像 |
+| `PaperPhonePlus-2.8.5-arm64-mac.zip` | Apple Silicon ZIP 压缩包 |
 | `SHA256SUMS.txt` | 下载文件的 SHA-256 校验值 |
 
 当前安装包适用于 Apple Silicon Mac，并已使用 Apple Developer ID 证书签名；当前构建尚未装订 Apple 公证票据。默认配置不生成 Intel 或 Universal 安装包。如果 Gatekeeper 阻止首次启动，请在 Finder 中按住 Control 点击应用，选择“打开”，再确认启动。

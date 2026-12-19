@@ -6,7 +6,7 @@
 
   <p>
     <img src="https://img.shields.io/badge/Platform-macOS-blue?style=flat-square&logo=apple" alt="Platform" />
-    <img src="https://img.shields.io/badge/Version-2.8.4-green?style=flat-square" alt="Version" />
+    <img src="https://img.shields.io/badge/Version-2.8.5-green?style=flat-square" alt="Version" />
     <img src="https://img.shields.io/badge/Electron-36-47848F?style=flat-square&logo=electron" alt="Electron" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" alt="React" />
     <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript" alt="TypeScript" />
@@ -26,10 +26,10 @@
 
 完整版本更新记录已迁移至 [changelog.md](changelog.md)。
 
-### 2.8.4
+### 2.8.5
 
-- 本服一对一语音、视频和群会议强制使用 LiveKit 端到端媒体加密。通话界面显示加密建立、成功和失败状态。
-- 通话需要 2.8.4 或兼容的 Paperphone-plus 服务端和客户端。加密建立失败时会结束通话。
+- 支持 2.8.5 服务端发起的单账号身份密钥重置。用户再次登录时，本机会准备新密钥，并在密码及已启用的双重验证通过后完成登记。
+- 重置后请与联系人重新核验身份。依赖旧密钥的历史消息可能无法解密。
 
 
 Download the Apple Silicon (arm64) DMG from [Releases](../../releases).
